@@ -22,10 +22,6 @@ For general installation, try the following:
 
 ***
 
-##Profiles
-* [Default bicycle profile](https://github.com/ifed3/PBR/blob/master/osrm-profiles/bicycle.lua) (called .lua files)
-* [Default pedestrian profile](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/foot.lua)
-
 
 ###Loading in Data and Creating Custom Profiles
 * https://github.com/sosm/cbf-routing-profiles
