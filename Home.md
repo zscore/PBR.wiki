@@ -31,7 +31,7 @@ For general installation, try the following:
 * https://github.com/sosm/cbf-routing-profiles
 * We might be able to aggregate bumpiness into a square grid, load that up, and use that in our routing profile.
 https://github.com/Project-OSRM/osrm-backend/wiki/Integrating-third-party-raster-data
-
+* Here's some lua magic that integrates POSTGis data into the profile by querying a PostGres database https://github.com/Project-OSRM/osrm-backend/blob/develop/profiles/examples/postgis.lua
 
 ###Avoidances and Preferences
 * Heavy bus routes via CTA ridership data; actually, if the bus's average speed matches the bicyclist (because then it would mean that the bicyclist and the bus are tracking each other)
