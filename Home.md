@@ -26,6 +26,13 @@ For general installation, try the following:
 * [Default bicycle profile](https://github.com/ifed3/PBR/blob/master/osrm-profiles/bicycle.lua) (called .lua files)
 * [Default pedestrian profile](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/foot.lua)
 
+
+###Loading in Data and Creating Custom Profiles
+* https://github.com/sosm/cbf-routing-profiles
+* We might be able to aggregate bumpiness into a square grid, load that up, and use that in our routing profile.
+https://github.com/Project-OSRM/osrm-backend/wiki/Integrating-third-party-raster-data
+
+
 ###Avoidances and Preferences
 * Heavy bus routes via CTA ridership data; actually, if the bus's average speed matches the bicyclist (because then it would mean that the bicyclist and the bus are tracking each other)
 * Construction areas via Public Way Closures and rough grooved areas
