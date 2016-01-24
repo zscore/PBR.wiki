@@ -30,6 +30,8 @@ https://github.com/Project-OSRM/osrm-backend/wiki/Integrating-third-party-raster
 * Here's some lua magic that integrates POSTGis data into the profile by querying a PostGres database https://github.com/Project-OSRM/osrm-backend/blob/develop/profiles/examples/postgis.lua
 * Here's the raster class that reads in a text matrix and allows you to use values in profile. https://github.com/Project-OSRM/osrm-backend/blob/develop/src/extractor/raster_source.cpp
 * Here's a description of external data that OSRM can read in via the raster interface http://resources.esri.com/help/9.3/arcgisdesktop/com/gp_toolref/spatial_analyst_tools/esri_ascii_raster_format.htm
+* Alternatively, if we can assign bumpiness to road segments, we can update it via this mechanism:
+https://github.com/Project-OSRM/osrm-backend/wiki/Traffic
 
 ###Avoidances and Preferences
 * Heavy bus routes via CTA ridership data; actually, if the bus's average speed matches the bicyclist (because then it would mean that the bicyclist and the bus are tracking each other)
